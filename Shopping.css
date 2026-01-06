@@ -1,0 +1,21 @@
+.control-card{
+    /* position: relative; */
+    display: flex;
+    justify-content: space-between;
+    margin: 25px;
+}
+.item-promotion{
+    width: 200px;
+    border-radius: 12px;
+    /* background-color: black; */
+}
+.control-svg{
+    justify-content: end;
+    margin-top: 70px;
+}
+img{ 
+     width: 100px; 
+     /* margin: 0;  */
+     height:auto; 
+     /* border-radius: 5px;  */
+} 

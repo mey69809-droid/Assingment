@@ -1,0 +1,73 @@
+
+body{
+    background-image: url(/image/c8.jpg);
+    background-repeat: no-repeat;
+    margin: 0;
+    margin-top: 70px;
+}
+.control-head{
+    margin: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.bg{
+    position: relative;
+    margin: 0 auto;
+    width: 900px;
+    height: 500px;
+    max-height: 100vh;
+    background-color: whitesmoke;
+    margin-top: 80px;
+}
+.control-bg-image{
+    padding: 0;
+    position: relative;
+}
+.big-card{
+    margin-top: 100;
+    /* position: absolute; */
+    width: 420px;
+    height: 500px;
+    /* margin: 0; */
+
+}
+.control-small-card{
+    position: absolute;
+    margin: 10px;
+    margin-top: -490px;
+    /* display: flex; */
+    
+}
+.small-card {
+    gap: 10px;
+    margin: 0;
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    height: 120px;
+    width: 100px;
+
+}
+.small-card:hover{
+    border-color: rgb(20, 7, 7);
+}
+
+.control-text{
+    margin: 25px;
+    margin-left: 450px;
+    margin-top: -485px;
+}
+span{
+    display: inline;
+    text-decoration: line-through;
+    margin:  10px;
+
+}
+.control-button{
+    margin: 0px;
+    margin-top: 25px;
+}
+.bord{
+    margin-bottom: 25px;
+}
+
